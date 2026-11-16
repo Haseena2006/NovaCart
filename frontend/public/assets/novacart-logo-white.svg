@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 52" fill="none">
+  <defs>
+    <linearGradient id="novaGradW" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#60A5FA" />
+      <stop offset="100%" stop-color="#3B82F6" />
+    </linearGradient>
+    <linearGradient id="sparkleGradW" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#93C5FD" />
+      <stop offset="100%" stop-color="#FFFFFF" />
+    </linearGradient>
+  </defs>
+  <!-- Shopping Bag Symbol with Nova Star -->
+  <g transform="translate(6, 4)">
+    <!-- Bag Body -->
+    <rect x="4" y="14" width="34" height="28" rx="7" fill="#FFFFFF" />
+    <!-- Accent Fold -->
+    <path d="M4 22C4 17.5817 7.58172 14 12 14H30C34.4183 14 38 17.5817 38 22V24C38 24 28 28 21 28C14 28 4 24 4 24V22Z" fill="url(#novaGradW)" opacity="0.95" />
+    <!-- Bag Handle -->
+    <path d="M14 14V11C14 7.13401 17.134 4 21 4C24.866 4 28 7.13401 28 11V14" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" />
+    <!-- Inner Handle Shadow line -->
+    <path d="M17 14V11C17 8.79086 18.7909 7 21 7C23.2091 7 25 8.79086 25 11V14" stroke="url(#novaGradW)" stroke-width="1.8" stroke-linecap="round" />
+    <!-- Nova Star -->
+    <path d="M36 6C36 9.31371 38.6863 12 42 12C38.6863 12 36 14.6863 36 18C36 14.6863 33.3137 12 30 12C33.3137 12 36 9.31371 36 6Z" fill="url(#sparkleGradW)" />
+  </g>
+  <!-- NovaCart Wordmark -->
+  <text x="62" y="34" font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="27" font-weight="800" letter-spacing="-0.04em" fill="#FFFFFF">
+    Nova<tspan fill="#60A5FA">Cart</tspan>
+  </text>
+  <circle cx="212" cy="30" r="3.5" fill="#60A5FA" />
+</svg>

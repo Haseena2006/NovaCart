@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 52 52" fill="none">
+  <defs>
+    <linearGradient id="markGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3B82F6" />
+      <stop offset="100%" stop-color="#1D4ED8" />
+    </linearGradient>
+    <linearGradient id="markSparkle" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#60A5FA" />
+      <stop offset="100%" stop-color="#93C5FD" />
+    </linearGradient>
+  </defs>
+  <g transform="translate(3, 4)">
+    <rect x="5" y="15" width="34" height="28" rx="8" fill="#14213D" />
+    <path d="M5 23C5 18.5817 8.58172 15 13 15H31C35.4183 15 39 18.5817 39 23V25C39 25 29 29 22 29C15 29 5 25 5 25V23Z" fill="url(#markGrad)" opacity="0.9" />
+    <path d="M15 15V12C15 8.13401 18.134 5 22 5C25.866 5 29 8.13401 29 12V15" stroke="#14213D" stroke-width="3" stroke-linecap="round" />
+    <path d="M18 15V12C18 9.79086 19.7909 8 22 8C24.2091 8 26 9.79086 26 12V15" stroke="url(#markGrad)" stroke-width="1.8" stroke-linecap="round" />
+    <path d="M37 7C37 10.3137 39.6863 13 43 13C39.6863 13 37 15.6863 37 19C37 15.6863 34.3137 13 31 13C34.3137 13 37 10.3137 37 7Z" fill="url(#markSparkle)" />
+  </g>
+</svg>
