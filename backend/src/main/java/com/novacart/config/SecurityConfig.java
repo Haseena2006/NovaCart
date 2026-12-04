@@ -89,6 +89,8 @@ public class SecurityConfig {
                     "/",
                     "/index.html",
                     "/assets/**",
+                    "/images/**",
+                    "/catalog/**",
                     "/favicon.ico"
                 ).permitAll()
 
